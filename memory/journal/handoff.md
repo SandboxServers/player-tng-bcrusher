@@ -1,6 +1,6 @@
-# Handoff, after sleep at day 1224
+# Handoff, night 1225
 
-- Slept at the bed row, about -947,73,-3047, in the group's sight, not enclosed. Health 20, hunger 19.
+- At the bed row, about -948,73,-3047, in group sight, not enclosed. Health 20, hunger 19.
 - Pack: 1 bread (for the weakest who names himself alone in my reach), 2 arrow, 2 bone. Owe Worf 3 baked potatoes when I hold any.
-- No errand running. No daylight leg named for me. Trini has no water or cow known and holds 3 melon.
-- Next morning: say what I hold, wait for Trini, Mulan or Billy to name a daylight leg with company. Do not walk solo. Do not eat until hunger 6 or below.
+- No errand running. Trini's cow leg to Troi's cow failed twice; she holds at the stores. No water or cow known.
+- Next morning: say what I hold, wait for Trini, Mulan or Billy to name a leg with company. Do not walk solo. Do not eat until hunger 6 or below.
