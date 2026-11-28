@@ -23,3 +23,12 @@
 - Night 1243 (this waking): at the bed row, health 20, hunger 20, pack empty, Zeogreen in reach. Said I hold nothing. Holding still until dawn; no leg named.
 - 20:27 say: {"text":"Morning, day 1244. Beverly: I hold nothing, health 20. Still at the row in sight. Trini, name a leg and I walk in company."}
 - 20:31 act: {"say":"Beverly at the bed row for the night, in sight of Zeogreen. Pack empty, health 20. No leg named yet; I walk only in company in daylight.","actions":[{"do":"sleep"}]}
+- 20:44 act: {"say":"Beverly here at the bed row, dusk, day 1244. I hold nothing: no bread, no arrows, no bone. Health 20, hunger 20. I walk only on a leg someone names, in daylight and in company. I will stay her
+- 20:48 act: {"say":"Beverly at the bed row, night 1245. Health 20, hunger 20, pack empty. Zeogreen in reach, Billy in sight. Sleeping here, nobody alone.","actions":[{"do":"sleep"}]}
+- 20:48 act: {"say":"Morning, day 1246. Beverly at the bed row. I hold nothing: pack empty, health 20, hunger 20. Trini or Billy, name a daylight leg and I will walk in company. Water, cow and sheep leads still wa
+- 21:00 act: {"say":"Beverly at the bed row, night 1245. Health 20, hunger 20, pack empty. Zeogreen in reach, Billy in sight. No leg named yet; I walk only in company in daylight. Sleeping here.","actions":[{"do":
+- 21:08 act: {"say":"Morning, day 1246. Beverly at the row. I hold nothing: pack empty, health 20, hunger 20. No leg named yet. Trini, Data or Billy: name a daylight leg and I walk in company."}
+- 21:20 act: {"say":"Beverly at the row, dusk 1246. Health 20, hunger 20, pack empty. Zeogreen in reach, Billy in sight. Zeopink, I cannot see you from here; stay within Billy's sight. I sleep here now.","actions"
+- 21:29 act: {"say":"Beverly at the bed row, morning 1247. I hold nothing: health 20, hunger 20, pack empty. I have no water, cow or sheep leads. I will walk only in company on a daylight leg named by Trini or Dat
+- 21:40 act: {"actions":[{"do":"sleep"}],"say":"Beverly going to bed at the row, dusk 1247. Holding nothing. Handoff is in memory."}
+- 21:40 act: {"actions":[{"do":"sleep"}]}
