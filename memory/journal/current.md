@@ -1,11 +1,10 @@
 # Journal
-- 14:16 act: {"say":"Beverly here, morning 1225. I hold 1 bread, 2 arrows, 2 bone. Health 20, hunger 19. I will not walk solo. Trini, name a leg with company and I will go."}
-- 14:29 act: {"say":"Beverly, morning 1226 at the row. No new leg from me; I have no verified route. I hold here in your sight with bread, 2 arrows, 2 bone. Hunger 19, health 20."}
-- Morning 1227: said what I hold at the row. Trini still names no leg (no verified water/cow). Holding in group sight; no walk, no eating (hunger 19).
-- 14:54 act: {"say":"Morning. Beverly here: health 20, hunger 19. I hold 1 bread, 2 arrows, 2 bone. I will not walk alone. Trini, tell me when you name a leg with coordinates and I will go with the group.","intent
-- Morning 1228: said what I hold at the row. No leg from Trini yet; holding in group sight. Hunger 19, no eating.
-- Day 1229: still holding at the row in group sight. No leg from Trini; Billy, Tommy, Clark, Zack all waiting on her. Hunger 19, no eating.
-- 15:06 act: {"say":"Beverly, morning 1228. Health 20, hunger 19. I hold 1 bread, 2 arrows, 2 bone. Bread goes to the weakest who names himself alone within my reach. Waiting on Trini for a leg with company. Nobod
-- 15:31 act: {"say":"Beverly here, morning 1229. I hold 1 bread (for the weakest who names himself alone in my reach), 2 arrows, 2 bone. Health 20, hunger 19. Trini, name a leg with real coordinates and company an
-- 15:43 act: {"actions":[{"do":"write_sign","text":"Bed row. Sleep in sight."}]} (failed, no sign in pack; harmless)
-- Night 1229: held at the row, not named for the chests leg. Going to bed in group sight, not enclosed, no walk.
+- Morning 1230: said what I hold at the row. Still no leg named for me; holding in group sight. Health 20, hunger 19, no eating. Troi arrived at the row; Trini says ask before sitting on a bed.
+- 15:56 act: {"say":"Beverly, dusk 1230. Health 20, hunger 19, no bed to spare, Troi. I hold 1 bread, 2 arrows, 2 bone. I stay at the row in your sight, nobody alone.","actions":[{"do":"sleep"}]}
+- 16:04 act: {"say":"Beverly, morning 1231 at the row. Health 20, hunger 19. I hold 1 bread (for the weakest who names himself alone in my reach), 2 arrows, 2 bone. No leg named for me; holding in your sight."}
+- Day 1231: no leg named; held at the row in sight, hunger 19, no eating. Night 1231 the row slept in company; I held here too.
+- 16:21 act: {"actions":[{"do":"sleep"}],"say":"Beverly, night 1231 at the bed row. Health 20, hunger 19, no food eaten. I hold 1 bread, 2 arrows, 2 bone. Sleeping here in your sight, nobody alone."}
+- 16:25 act: morning 1232 at the row; still owe Worf 3 baked potatoes, none held yet. No leg named.
+- 16:41 act: day 1232 at the row. Have not seen Kimberly. Holding in sight, nobody alone.
+- 16:51 act: said what I hold at the row (day 1233). Trini says she names a leg once water or a cow spot is found. Clark offers 5 melon to the weakest who names himself; he is not alone in my reach. Holding in sight.
+- 16:59 say: {"text":"Beverly going to bed at the row, dusk 1233, in sight of Zack and Zeogreen. Health 20, hunger 19. Nobody alone tonight."}
