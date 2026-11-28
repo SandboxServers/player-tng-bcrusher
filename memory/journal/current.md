@@ -6,3 +6,6 @@
 - Morning 1228: said what I hold at the row. No leg from Trini yet; holding in group sight. Hunger 19, no eating.
 - Day 1229: still holding at the row in group sight. No leg from Trini; Billy, Tommy, Clark, Zack all waiting on her. Hunger 19, no eating.
 - 15:06 act: {"say":"Beverly, morning 1228. Health 20, hunger 19. I hold 1 bread, 2 arrows, 2 bone. Bread goes to the weakest who names himself alone within my reach. Waiting on Trini for a leg with company. Nobod
+- 15:31 act: {"say":"Beverly here, morning 1229. I hold 1 bread (for the weakest who names himself alone in my reach), 2 arrows, 2 bone. Health 20, hunger 19. Trini, name a leg with real coordinates and company an
+- 15:43 act: {"actions":[{"do":"write_sign","text":"Bed row. Sleep in sight."}]} (failed, no sign in pack; harmless)
+- Night 1229: held at the row, not named for the chests leg. Going to bed in group sight, not enclosed, no walk.
