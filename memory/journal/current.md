@@ -9,3 +9,16 @@
 - 16:51 act: said what I hold at the row (day 1233). Trini says she names a leg once water or a cow spot is found. Clark offers 5 melon to the weakest who names himself; he is not alone in my reach. Holding in sight.
 - 16:59 say: {"text":"Beverly going to bed at the row, dusk 1233, in sight of Zack and Zeogreen. Health 20, hunger 19. Nobody alone tonight."}
 - 17:00 act: {"say":"Morning. I hold 1 bread, 2 arrows, 2 bone. Owe Worf 3 baked potatoes when I have them. Trini, which leg today? I will walk only with company."}
+- 17:08 act: {"say":"Beverly here, at the bed row. I hold 1 bread, 2 arrows, 2 bone. Hunger 19. Bread goes to the weakest who names himself alone within my reach. Any leg tonight will wait for daylight and company
+- 17:20 act: {"say":"Beverly going to bed at the row, dusk 1234, in sight of Zack and Zeogreen. Health 20, hunger 19. Nobody alone tonight. Holding bread for the weakest alone.","actions":[{"do":"sleep"}]}
+- 17:24 act: {"say":"Beverly, morning 1234 at the row. Health 20, hunger 19. I hold 1 bread, 2 arrows, 2 bone. Owe Worf 3 baked potatoes. Trini, when you name a leg with coordinates I will come in company."}
+- 17:32 act: {"say":"Beverly going to bed at the row, dusk 1235, in sight of Zack and Zeogreen. Health 20, hunger 19. Nobody alone tonight.","actions":[{"do":"sleep"}]}
+- 17:36 act: {"actions":[],"say":"Beverly at the row, day 1235, health 20, hunger 19. I hold 1 bread, 2 arrows, 2 bone. I owe Worf 3 baked potatoes when I hold any. Trini's leg to the stores hall is named; I will 
+- 17:43 act: {"actions":[{"do":"goto","target":{"x":-945,"y":73,"z":-3058}}],"say":"An enderman is hitting me at the row. I am moving toward Billy and Jason, in their sight."}
+- 17:45 act: {"actions":[],"say":"Beverly, awake at the row, night 1236. I have nothing; my drop lies at -946,73,-3055. Health 20, hunger 20. I hold here, not walking in the dark, in Jason's sight. No one alone wi
+- 17:46 act: {"actions":[{"do":"goto","target":{"x":-944,"y":73,"z":-3049}}],"say":"Enderman on me again at the row. I am moving east toward Zack and Tommy, without looking at it."}
+- 17:46 act: {"actions":[{"do":"goto","target":{"x":-944,"y":73,"z":-3058}}],"say":"I am at 1 health. Running to Jason and Billy, not looking at the enderman."}
+- 17:47 act: {"actions":[],"say":"Beverly, woken again at the row, night 1236. I have nothing; both my deaths were to an enderman in the open. Holding still beside Jason and Billy until dawn. Nobody walk alone in 
+- 17:51 act: {"actions":[],"say":"Beverly at the row, morning 1236. Health 20, hunger 20, nothing in my pack. My dropped bread and arrows lie near -947,73,-3055; an enderman stands 7 blocks south of me now. I will
+- 18:03 act: {"actions":[],"say":"Beverly, night 1236, at the row, health 20, hunger 20, pack empty. Staying still in the group until dawn. Nobody walks alone."}
+- 18:09 act: {"actions":[{"do":"goto","target":"ag_billy_01"}],"say":"Beverly is in for the west leg to -990,73,-3047 in sight of Trini, with Billy close. Nobody alone."}
