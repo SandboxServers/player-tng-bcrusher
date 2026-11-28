@@ -24,3 +24,4 @@
 - 18:09 act: {"actions":[{"do":"goto","target":"ag_billy_01"}],"say":"Beverly is in for the west leg to -990,73,-3047 in sight of Trini, with Billy close. Nobody alone."}
 - 18:16 say: {"text":"Beverly here at the bed row. Health 20, hunger 20, pack empty. Waiting for Trini's leg; I will follow in sight only."}
 - 18:29 act: {"say":"Beverly at the row, dawn 1238. Health 20, hunger 20, pack empty. Holding in sight for Trini's named leg; I will follow only with company."}
+- 18:38 act: {"say":"Beverly here, at the bed row with Billy, Zeogreen, Zeopink and Clark. I hold nothing now, pack empty. Health and hunger full. I will stay here in your sight through the night.","intent":{"goal
