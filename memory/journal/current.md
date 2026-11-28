@@ -4,3 +4,5 @@
 - Dusk 1239: going to bed at the row in group sight. Handoff written.
 - Day 1240 morning: said what I hold (nothing). At the row with Billy, Zeogreen, Zeopink, Tommy, Clark in sight. No leg named.
 - Dusk 1240 to night: still at the row, health 20, hunger 20. Zeogreen says he sleeps here, nobody alone. Going to sleep at the row in sight, not enclosed.
+- Morning 1240 (new day): slept, woke at row. Said what I hold (nothing), asked Trini or Billy for a named leg. Waiting.
+- 19:18 say: {"text":"Beverly, night 1240. Health 20, hunger 20, pack empty. At the bed row in sight of Billy and Zeogreen. Nobody alone. Sleeping here."}
