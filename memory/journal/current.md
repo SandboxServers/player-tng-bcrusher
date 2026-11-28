@@ -17,3 +17,9 @@
 - 20:06 act: {"say":"Beverly here at the bed row, night. I hold nothing: pack empty, health 20, hunger 20. I hold still in sight of the row until dawn. No leg named for me yet; I walk only in company in daylight."
 - 20:10 act: {"say":"Morning, day 1243. Beverly at the bed row. I hold nothing: pack empty, health 20, hunger 20. Trini or Billy, name a daylight leg with coordinates and I will walk in company."}
 - 20:18 act: {"say":"Beverly at the bed row for the night, in sight of Zeogreen. Pack empty, health 20. No leg named yet; I walk only in company in daylight.","actions":[{"do":"sleep"}]}
+- 20:19 say: {"text":"Beverly here, at the bed row. I hold nothing. Waiting for daylight and a named leg from Trini or Billy."}
+- Morning 1244: said I hold nothing (health 20, hunger 20). Still at the row in sight. Billy asks for water/cow/sheep leads; I have none yet. No leg named.
+- Dusk 1244: slept at the row, Zeogreen in reach, Billy, Clark, Tommy in sight. Sleep stayed at 1 of 3 asleep, so I woke still at the row. Health 20, pack empty. No leg named. Holding.
+- Night 1243 (this waking): at the bed row, health 20, hunger 20, pack empty, Zeogreen in reach. Said I hold nothing. Holding still until dawn; no leg named.
+- 20:27 say: {"text":"Morning, day 1244. Beverly: I hold nothing, health 20. Still at the row in sight. Trini, name a leg and I walk in company."}
+- 20:31 act: {"say":"Beverly at the bed row for the night, in sight of Zeogreen. Pack empty, health 20. No leg named yet; I walk only in company in daylight.","actions":[{"do":"sleep"}]}
