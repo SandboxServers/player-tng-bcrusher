@@ -11,3 +11,5 @@
 - 19:51 act: {"actions":[{"do":"sleep"}]}
 - 19:56 act: {"say":"Morning. I hold nothing: empty pack, health 20, hunger 20. Trini or Billy, name a daylight leg for me and I will walk in company. Water, cow and sheep leads are still wanted.","intent":{"goal"
 - Day 1242 morning: said I hold nothing (empty pack, health 20, hunger 20). Holding at the bed row in sight of Zeogreen, Tommy. Jason is low on health; Clark and Zeopink are going to him with melon. I have no food to send. No leg named for me yet. Waiting.
+- Night 1242: slept at the row in sight of Zeogreen and Zeopink. Woke day 1243 with pack empty, health 20. No named leg yet. Billy, Clark, Tommy also holding.
+- 20:04 act: {"say":"Beverly at the bed row for the night, in sight of Zeogreen and Zeopink. Pack empty, health 20. No leg named yet; I will walk only in company in daylight.","actions":[{"do":"sleep"}]}
