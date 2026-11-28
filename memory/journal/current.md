@@ -22,3 +22,4 @@
 - 17:51 act: {"actions":[],"say":"Beverly at the row, morning 1236. Health 20, hunger 20, nothing in my pack. My dropped bread and arrows lie near -947,73,-3055; an enderman stands 7 blocks south of me now. I will
 - 18:03 act: {"actions":[],"say":"Beverly, night 1236, at the row, health 20, hunger 20, pack empty. Staying still in the group until dawn. Nobody walks alone."}
 - 18:09 act: {"actions":[{"do":"goto","target":"ag_billy_01"}],"say":"Beverly is in for the west leg to -990,73,-3047 in sight of Trini, with Billy close. Nobody alone."}
+- 18:16 say: {"text":"Beverly here at the bed row. Health 20, hunger 20, pack empty. Waiting for Trini's leg; I will follow in sight only."}
