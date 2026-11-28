@@ -8,3 +8,4 @@
 - 16:41 act: day 1232 at the row. Have not seen Kimberly. Holding in sight, nobody alone.
 - 16:51 act: said what I hold at the row (day 1233). Trini says she names a leg once water or a cow spot is found. Clark offers 5 melon to the weakest who names himself; he is not alone in my reach. Holding in sight.
 - 16:59 say: {"text":"Beverly going to bed at the row, dusk 1233, in sight of Zack and Zeogreen. Health 20, hunger 19. Nobody alone tonight."}
+- 17:00 act: {"say":"Morning. I hold 1 bread, 2 arrows, 2 bone. Owe Worf 3 baked potatoes when I have them. Trini, which leg today? I will walk only with company."}
