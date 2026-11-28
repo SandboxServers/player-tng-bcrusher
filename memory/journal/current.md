@@ -23,3 +23,5 @@
 - morning 1224: Trini names no leg (no water or cow found yet). Billy holds too. I hold at the row in sight, nobody alone.
 - dusk 1224: others going to bed at the row in sight; Clark at health 17 hunger 16, nobody alone asked for bread. I hold my bread. Going to sleep here in sight, not enclosed.
 - 13:39 act: {"say":"Beverly here, at the row, morning. I hold 1 bread, 2 arrows, 2 bone. Health 20, hunger 19. Waiting for Trini, Mulan or Billy to name a daylight leg with company."}
+- 13:52 act: {"say":"Good morning, row. I hold 1 bread, 2 arrows, 2 bone. Health 20. Billy, Trini, Mulan: who names a daylight leg with company? I will stay at the row until then.","actions":[]}
+- day 1224 (morning, waking 1579): at the row, daylight, health 20, hunger 19. Said my pack to the row. Holding for a named daylight leg. Tommy, Zack, Billy, Zeogreen near; nobody alone.
