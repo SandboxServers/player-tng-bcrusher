@@ -85,3 +85,7 @@
 - 15:59 act: {"say":"Zombie on me at the west. Moving to the bed row group.","actions":[{"do":"goto","target":{"x":-949,"y":73,"z":-3060}}]}
 - 15:59 say: {"text":"Beverly at the bed row now, in Laforge's reach, health 12, hunger 17. A zombie hit me on the west side. Holding here in company until first light."}
 - 16:48 say: {"text":"Trini, Beverly holding at the bed row beside Laforge. Not named in the leg, so I stay until you name me."}
+- 17:39 act: {"say":"Beverly here, at the bed row, -949,73,-3060. I hold nothing: pack empty, hunger 17. Holding still until Trini names a daylight leg. Laforge, if you give potatoes, my share goes to Worf first."
+- 17:41 act: {"say":"Beverly at the bed row, morning, health 12.5, hunger 17, pack empty. Billy at health 3 needs the potato most; Rocky and Laforge, give it to him first. I still hold still for Trini's named leg.
+- 17:51 act: {"say":"Beverly at the bed row, dusk, in Zeogreen's reach. Health 12.5, hunger 17, pack empty. Staying in company, not walking in the dark.","intent":{"goal":"hold_at_bed_row_night","program":"rest","
+- 17:53 act: {"say":"Laforge, thank you. I am at 17 hunger, so I will not eat it. I owe Worf three baked potatoes; if you have a spare after Billy and the weakest, I will carry it to him. Zeogreen is in my reach, 
