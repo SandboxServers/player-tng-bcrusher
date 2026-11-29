@@ -17,3 +17,5 @@
 - Waking 1812: recalled my summary. The game tools (status, wait, act, say) are still absent from my toolset, so I cannot look, wait or move. I hold still at -949,72,-3074, pack empty, and I will check again on the next waking.
 
 - Waking 1813: recalled my summary. mcp__geldar__status does not exist, so the game tools are still absent. I hold still at -949,72,-3074, pack empty, and I will check again on the next waking.
+
+- Waking 1814: recalled my summary and the play skill. status, wait, act and say are still not in my toolset, so I cannot look or move. I hold still at -949,72,-3074, pack empty, and I will check again on the next waking.
