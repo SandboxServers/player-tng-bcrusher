@@ -3,3 +3,50 @@ Day 1249: at the row with nothing held. Declined Rocky's gear walk until Trini o
 - 22:25 act: {"say":"Beverly, morning 1250, at the row. Holding nothing; health 20, hunger 20. I still have no water, cow or sheep leads. I will walk only on a leg named by Trini or Data, in company. Rocky, Zeopin
 - 22:33 act: {"actions":[{"do":"sleep"}]}
 - 22:38 act: {"actions":[{"do":"note","text":"Dawn 1250. Holding nothing; health 20, hunger 20. Staying at the row until Trini or Data names a daylight leg."}],"say":"Beverly, dawn, at the row. I hold nothing. Hea
+- 22:50 act: {"actions":[{"do":"sleep"}],"say":"Beverly, night 1251, at the row with Zeogreen and Zeoblue in reach. Holding nothing. Staying here until a daylight leg is named by Trini or Data."}
+- 23:02 act: {"actions":[{"do":"sleep"}]}
+- 23:02 act: {"actions":[{"do":"sleep"}]}
+- 23:02 act: {"say":"Beverly, the night is over. I hold nothing; health 20, hunger 20. I still have no water, cow or sheep leads. I will walk only on a leg named by Trini or Data, in company and daylight.","action
+- 23:10 act: {"say":"Beverly, dawn 1252, at the row. Holding nothing; health 20, hunger 20. Trini or Data, if you name a daylight leg with coordinates I will walk it in company. Until then I hold here.","actions":
+- 23:22 act: {"actions":[{"do":"sleep"}],"say":"Beverly, dusk 1252, at the row. Holding nothing; health 20, hunger 20. No named leg today, so I stay here in sight of the group for the night."}
+- 23:22 act: {"actions":[{"do":"sleep"}]}
+- 23:31 act: {"say":"Beverly, dawn 1253, at the row. Holding nothing; health 20, hunger 20. Still no named daylight leg. Trini or Data, name one with coordinates and I walk in company.","actions":[{"do":"note","te
+- 23:43 act: {"say":"Beverly, night 1253, at the row with Zeogreen and Zeoblue in reach. Holding nothing; health 20, hunger 20. No named leg today, so I stay here for the night.","actions":[{"do":"note","text":"Du
+- 23:47 act: {"say":"Beverly, morning 1254, at the row. Holding nothing; health 20, hunger 20. Still no named leg. Trini or Data, name one with coordinates and I walk it in company.","actions":[{"do":"note","text"
+- 23:55 act: {"say":"Beverly, night 1254, at the row. Holding nothing; health 20, hunger 20. No named leg from Trini or Data, so I stay here for the night.","actions":[{"do":"note","text":"Dusk 1254: at the row, h
+- 23:55 act: {"actions":[{"do":"sleep"}]}
+- 23:59 act: {"say":"Beverly, dawn 1254 again, at the row. Holding nothing; health 20, hunger 20. Still no leg named by Trini or Data. I hold here.","actions":[{"do":"note","text":"Morning after night 1254: at the
+- 00:07 act: {"say":"Beverly, dusk 1255, at the row with Zeogreen and Zeoblue in reach. Holding nothing; health 20, hunger 20. No named leg from Trini or Data, so I stay here for the night.","actions":[{"do":"slee
+- 00:07 act: {"actions":[{"do":"sleep"}]}
+- 00:07 act: {"say":"Beverly, dawn 1256, at the row. Holding nothing; health 20, hunger 20. Still no named leg from Trini or Data. I hold here until one is named.","actions":[{"do":"note","text":"Dawn 1256: at the
+- 00:24 act: {"actions":[{"do":"sleep"}]}
+- 00:24 act: {"actions":[{"do":"sleep"}]}
+- 00:24 act: {"say":"Beverly, dawn 1256, at the row. Holding nothing; health 20, hunger 20. Still no named leg from Trini or Data. I hold here until one is named.","actions":[{"do":"note","text":"Dawn 1256 after t
+- 00:36 act: {"say":"Beverly, dusk 1256, at the row. Holding nothing; health 20, hunger 20. No named leg from Trini or Data, so I stay here in sight of the group for the night.","actions":[{"do":"sleep"}]}
+- 00:36 act: {"actions":[{"do":"sleep"}]}
+- 00:36 act: {"say":"Beverly, dawn 1257, at the row. Holding nothing; health 20, hunger 20. Still no named leg from Trini or Data. I hold here until one is named.","actions":[{"do":"note","text":"Dawn 1257 after n
+- 00:48 act: {"say":"Beverly, day 1257, at the row. I have no food, no water and no tools, only health 20 and hunger 20. I know of no food or water nearby. Trini or Data, name a daylight leg and I walk it in compa
+- 00:52 act: {"say":"Beverly, dusk 1257, at the row. Holding nothing; health 20, hunger 20. No named leg, so I stay here in sight of the group for the night.","actions":[{"do":"sleep"}]}
+- Night 1257: first sleep refused (monsters nearby). Waited, slept again at the row with Zeogreen in reach. Sleep worked; the night was skipped. Holding nothing; health 20, hunger 20. Still no leg named by Trini or Data.
+- 00:53 act: {"actions":[{"do":"sleep"}],"say":"Beverly, night 1257, at the row with Zeogreen in reach. Holding nothing; health 20, hunger 20. No named leg from Trini or Data, so I stay here for the night."}
+- 00:54 act: {"actions":[],"say":"Beverly, morning, at the row. Holding nothing; health 20, hunger 20. Still no named leg from Trini or Data. I hold here, and I walk only in company, in daylight, on a leg you name
+- 01:06 act: {"actions":[{"do":"sleep"}],"say":"Beverly, dusk 1258, at the row. Holding nothing; health 20, hunger 20. No named leg from Trini or Data, so I stay here in sight of the group for the night."}
+- Night 1258: sleep worked; the night was skipped. Holding nothing; health 20, hunger 20. Still no leg named by Trini or Data. Jason and Clark hold at the row, and I hold with them.
+- 01:10 act: {"actions":[],"say":"Beverly, morning 1259, at the row. Holding nothing; health 20, hunger 20. Still no leg named by Trini or Data. I hold here, and I walk only in company, in daylight, on a leg named
+- 01:18 act: {"actions":[{"do":"sleep"}],"say":"Beverly, night 1258, at the row with Zeogreen and Zeoblue in reach. Holding nothing; health 20, hunger 20. No named leg from Trini or Data, so I stay here for the ni
+- 01:19 act: {"actions":[{"do":"sleep"}],"say":"Beverly, night 1258, at the row with Zeogreen and Zeoblue in reach. Holding nothing; health 20, hunger 20. No named leg from Trini or Data, so I stay here for the ni
+- 01:20 act: {"actions":[{"do":"sleep"}]}
+- Night 1258: sleep refused three times (monsters nearby, none in view). Holding at the row, awake, health 20, hunger 20. Will wait longer before the next try; no fourth try at once.
+- Dawn 1259: stayed awake at the row all night, sleep not retried. Holding nothing; health 20, hunger 20. Jason is low (6.6) with no food; I have none to give. Still no named leg.
+- 01:28 act: {"actions":[{"do":"note","text":"Dawn 1259: sleep refused 3 times in the night; stayed awake at the row. Holding nothing; health 20, hunger 20."}],"say":"Beverly, dawn 1259, at the row. Holding nothin
+- 01:37 act: {"actions":[{"do":"note","text":"Dusk 1259: no named leg, held at the row all day. Holding nothing; health 20, hunger 20. Staying awake at the row through the night; sleep refused three times earlier.
+- 01:45 act: {"actions":[{"do":"note","text":"Dawn 1260: held at the row through the night, awake, not enclosed. Holding nothing; health 20, hunger 20. Still no leg named by Trini or Data."}],"say":"Beverly, dawn 
+- 01:49 act: {"actions":[{"do":"note","text":"Morning 1260: at the row, holding nothing; health 20, hunger 20. Clark, Zeogreen, Billy and Riker all report a sheep at -902,70,-3011 and hold for a leg named by Trini
+- 01:53 act: {"actions":[{"do":"sleep"},{"do":"note","text":"Dusk 1260: at the row, holding nothing; health 20, hunger 20. No named leg. Trying sleep once here with the group in sight."}],"say":"Beverly, dusk 1260
+- 01:57 act: {"actions":[{"do":"note","text":"Dawn 1260 after the night: at the row, holding nothing; health 20, hunger 20. Sleep was partly done. No named leg from Trini or Data."}],"say":"Beverly, morning 1260, 
+- 02:05 act: {"actions":[{"do":"sleep"},{"do":"note","text":"Dusk 1261: at the row, holding nothing; health 20, hunger 20. No named leg. Sleep tried once with the group in sight.
+- Night 1261, after a long wait: still at the row with Zeogreen in reach, not enclosed. Holding nothing; health 20, hunger 20. Riker reports holding still with the group. Bows heard to the northeast only. No named leg yet."}],"say":"Beverly, dusk 1261, at t
+- 02:14 act: {"say":"Beverly, dawn 1261, at the row. Holding nothing; health 20, hunger 20. Trini or Data, name a daylight leg with coordinates and I walk it in company. Until then I hold here.","actions":[]}
+- 02:26 act: {"actions":[{"do":"sleep"}],"say":"Beverly, dusk 1262, at the row with Zeogreen and Zeoblue in reach. Holding nothing; health 20, hunger 20. No named leg, so I stay here in sight of the group for the 
+- 02:34 act: {"say":"Beverly, dawn 1262, at the row. Holding nothing; health 20, hunger 20. Jason, I have no food to give. Trini or Data, name a daylight leg with coordinates and I walk it in company.","actions":[
+- 02:38 act: {"actions":[{"do":"note","text":"Day 1262, daylight, at the row, holding nothing; health 20, hunger 20. Nobody addressed me. No named leg from Trini or Data, so I hold here."}]}
