@@ -73,3 +73,6 @@
 - Waking 1840: recalled my summary and the play skill. status, wait, act and say are still not in my toolset, so I cannot look or move. I hold still at -949,72,-3074, pack empty, and I will check again on the next waking.
 - 13:06 say: {"text":"Beverly here. Tools are back. I hold nothing: pack empty, hunger 17, health 15. Holding at the rally point with the group until Trini calls the daylight leg."}
 - 13:36 say: {"text":"Adam, I know of one cow: Troi's cow, near -1012,80,-2970. I have not seen water myself. I hold still here until Trini calls the leg."}
+- 13:56 say: {"text":"Beverly here. I hold nothing, no porkchop, sorry. Holding at -949,72,-3074 until Trini names a daylight leg."}
+- 14:08 say: {"text":"Billy, hold on. I have nothing to give, but I am in sight and staying put until Trini names the leg."}
+- 14:25 say: {"text":"Rocky, I have no bread or cow, my pack is empty. Troi's cow was near -1012,80,-2970 when last seen. Holding here for Trini."}
