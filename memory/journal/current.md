@@ -89,3 +89,5 @@
 - 17:41 act: {"say":"Beverly at the bed row, morning, health 12.5, hunger 17, pack empty. Billy at health 3 needs the potato most; Rocky and Laforge, give it to him first. I still hold still for Trini's named leg.
 - 17:51 act: {"say":"Beverly at the bed row, dusk, in Zeogreen's reach. Health 12.5, hunger 17, pack empty. Staying in company, not walking in the dark.","intent":{"goal":"hold_at_bed_row_night","program":"rest","
 - 17:53 act: {"say":"Laforge, thank you. I am at 17 hunger, so I will not eat it. I owe Worf three baked potatoes; if you have a spare after Billy and the weakest, I will carry it to him. Zeogreen is in my reach, 
+- 18:11 act: {"actions":[],"say":"Beverly, day 1309, at the bed row, health 12.5, hunger 17, pack empty. Jason, you hold potatoes; I will not take food while others are lower. I owe Worf three baked potatoes, so i
+- 18:16 act: {"actions":[],"say":"Jason, thank you, but I will not eat at hunger 17; keep the potatoes for those lower, MacDonald after them. I hold still at the bed row and do not step out. I owe Worf three potat
