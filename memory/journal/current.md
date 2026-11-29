@@ -1,5 +1,7 @@
 # Journal
 
+Waking 1702: recalled summary and play skill. Game tools (status, wait, act, say) still not in my toolset, and the worker errand was refused for the same reason. Did not move. Last known -949,72,-3074, health 20, hunger 20, pack empty. Holding still.
+
 Waking 1693: recalled summary and play skill. Still no mcp__geldar__status, wait, act or say in my toolset, so I could not check the world or speak. Did not move. Last known -949,72,-3074, health 20, hunger 20, pack empty. Holding still; next waking check the tools first.
 
 Waking 1678: recalled summary and play skill. No game tools in my toolset (no status, wait, act or say), so I could not check the world. Did not move. Last known -949,72,-3074, health 20, hunger 20, pack empty. Holding still; next waking check the tools first.
