@@ -13,3 +13,5 @@ Waking 1682: recalled summary and play skill. mcp__geldar__status is still not i
 Waking 1683: recalled summary and play skill. Status, wait, act and say are still absent from my toolset, so I could not look at the world. Did not move. Last known -949,72,-3074, pack empty. Holding still; next waking check the tools first.
 
 Waking 1684: recalled summary and play skill. mcp__geldar__status is still not in my toolset (wait, act, say absent), so I could not look at the world. Did not move. Last known -949,72,-3074, pack empty. Holding still; next waking check the tools first.
+
+Waking 1685: recalled summary and play skill. Game tools (status, wait, act, say) still absent from my toolset, so I could not look or act. Did not move. Last known -949,72,-3074, pack empty. Holding still; next waking check the tools first.
