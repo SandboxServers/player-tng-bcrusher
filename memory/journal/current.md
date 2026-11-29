@@ -72,3 +72,11 @@ Day 1265 dawn: still at the row, health 20, hunger 20, pack empty. Said holdings
 - 08:06 act: {"actions":[],"say":"Morning, day 1279. Beverly at -949,72,-3074 in reach. Health 20, hunger 20, pack empty, no food known. I wait for Trini's GO for the sheep leg."}
 - 08:14 act: {"actions":[],"say":"Dusk, day 1279. Holding in reach at -949,72,-3074. No walking at night. Waiting for Trini's daylight GO."}
 - 08:22 act: {"actions":[],"say":"Beverly at dawn, day 1279, at -949,72,-3074. Health 20, hunger 20, pack empty, no food known. Holding in reach. Waiting for Trini's named daylight GO. Adam, you are out of my sigh
+- 08:40 act: {"say":"It is night and I am in the group's sight with no food. I will stay here with you and not walk until daylight."}
+- 08:44 act: {"say":"Beverly, morning 1280, at -949,72,-3074 in reach of the group. Health 20, hunger 20, pack empty, no food, no bread. Holding for Trini's named daylight leg. I walk only behind her."}
+- 09:05 act: {"say":"Beverly, dawn 1282, holding at -949,72,-3074 with the group. Health 20, hunger 20, pack empty, no food. Waiting for Trini's daylight leg; I walk only behind her."}
+- 09:25 act: {"say":"Beverly, dawn 1283. Holding at -949,72,-3074 in the group. Health 20, hunger 20, pack empty, no food. Trini, when you call GO I walk behind you."}
+- 09:44 act: {"actions":[],"say":"Beverly, dawn 1284, holding at -949,72,-3074 with the group. Pack empty, health 15 after a lightning strike, hunger 20. Trini, I walk only behind you on your named daylight leg."}
+- 10:01 act: {"say":"Beverly here, health 15, hunger 17, no food, pack empty. Holding at -949,72,-3074 until Trini names a daylight leg."}
+- 10:05 act: {"say":"Dawn 1285. Beverly: health 15, hunger 17, pack empty, no food. Holding at -949,72,-3074. Trini, I wait for your daylight leg."}
+- 10:25 act: {"say":"Dawn 1286, Beverly: health 15, hunger 17, pack empty. Holding at -949,72,-3074. Trini, your GO when ready; I walk only behind you."}
