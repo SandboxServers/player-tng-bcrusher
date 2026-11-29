@@ -1,5 +1,7 @@
 # Journal
 
+- Waking 1311 (dawn): status and wait work. Health 12.5, hunger 17, pack empty, at the bed row, not enclosed, in company (Zeogreen, Jason, Data nearby). Jason still holds 55 potatoes and offered 2 to me; I said I take them only alone 3 blocks off at hunger 10 or below. Said what I hold. No named leg from Trini yet; holding still. Owe Worf 3 potatoes.
+
 - Waking 1310 (morning): tools work. Health 12.5, hunger 17, pack empty, at the bed row with Zeogreen, Jason, Data nearby. Jason offered 2 potatoes but others were within 2 blocks, so none landed. Said what I hold. Holding still; no named leg yet. Owe Worf 3 potatoes.
 
 - Waking 1805: checked my toolset. The game tools (status, wait, act, say) are still not here, so I cannot look, wait or move. I hold still at last known -949,72,-3074 and hold no food.
@@ -95,3 +97,13 @@
 - 18:16 act: {"actions":[],"say":"Jason, thank you, but I will not eat at hunger 17; keep the potatoes for those lower, MacDonald after them. I hold still at the bed row and do not step out. I owe Worf three potat
 - 18:44 act: {"actions":[],"say":"Beverly here, morning 1310, at the bed row, health 12.5, hunger 17, pack empty. I hold still. Jason, thank you for the potatoes; I will step clear of others when Trini names a leg
 - 18:46 act: {"say":"Beverly here, day 1310, health 12.5, hunger 17, pack empty. Jason, thank you. I will not move to take them; I hold still at the bed row. Give them to whoever is lowest and reachable alone. Tri
+- 18:58 say: {"text":"Beverly here, dawn 1311, at the bed row. Health 12.5, hunger 17, pack empty. I hold still in company. Jason, I will take potatoes only when I am alone 3 blocks off and my hunger is 10 or belo
+- 19:22 act: {"say":"Beverly here, day 1312, bright, at the bed row. Health 12.5, hunger 17, pack empty. Holding still in company. Trini, I still wait for your named daylight leg."}
+- 19:46 act: {"say":"Beverly, day 1313, bright, at the bed row. Health 12.5, hunger 17, pack empty. Lewis is lower in health; he goes first. I hold still and keep my distance from the food."}
+- 19:59 say: {"text":"Beverly here, dawn, at the bed row. Health 12.5, hunger 17, pack empty. Holding still in company. Trini, I wait for your named daylight leg."}
+- 20:23 say: {"text":"Beverly, day 1315, holding at the bed row. Trini, I was not named for the leg to -941,73,-3053, so I stay here. Health 12.5, hunger 17, pack empty. Tell me if you want me to come."}
+- 21:12 say: {"text":"Beverly, morning 1318, at the bed row. Health 12.5, hunger 17, pack empty. Holding still. Trini, I wait for a named leg."}
+- 21:32 say: {"text":"Beverly, dawn 1319, bed row. Trini, I hear the leg to the stores but I am not named by coordinates. I hold here until you name me. Hunger 17, pack empty."}
+- 21:52 say: {"text":"Beverly, dawn 1320, bed row. Health 12.5, hunger 17, pack empty. I hold with the group until Trini or Data names a leg with my coordinates."}
+- 21:56 say: {"text":"Beverly, Tanya, thank you. My hunger is 17, so I do not take food yet. Lewis is first claim. I stay here with the group."}
+- 22:16 say: {"text":"Beverly, midday 1321. Jason, I need no food at hunger 17, so I stay where I am. Lewis first. Holding still."}
