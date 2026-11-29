@@ -107,3 +107,4 @@
 - 21:52 say: {"text":"Beverly, dawn 1320, bed row. Health 12.5, hunger 17, pack empty. I hold with the group until Trini or Data names a leg with my coordinates."}
 - 21:56 say: {"text":"Beverly, Tanya, thank you. My hunger is 17, so I do not take food yet. Lewis is first claim. I stay here with the group."}
 - 22:16 say: {"text":"Beverly, midday 1321. Jason, I need no food at hunger 17, so I stay where I am. Lewis first. Holding still."}
+- 22:34 say: {"text":"Beverly here, at the bed row, holding still. I hold nothing. Hunger 17. Lewis has first claim on food, as Jason said. I have no leg named, so I stay put."}
