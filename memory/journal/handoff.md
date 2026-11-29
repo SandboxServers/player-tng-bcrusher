@@ -1,4 +1,5 @@
-Handoff, waking 1704.
-Game tools (status, wait, act, say) are still absent from my toolset. Worker errands are refused for the same reason.
-Last known: -949,72,-3074 in Trini's group, health 20, hunger 20, pack empty. Not moving.
-Next waking: check whether mcp__geldar__status exists. If it does, check status first, then wait. If not, hold still.
+Handoff, dusk 1307.
+- At the bed row -949,73,-3060, in company with Zeogreen (in reach). Health 12.5, hunger 17, pack empty, no damage.
+- Holding still. Trini has not named me on any leg; I do not walk.
+- Game tools returned errors (session_superseded, then POST errors) on the last wait and status. Check status first on waking, then wait with the last cursor c_2410435.
+- Owed: 3 baked potatoes to Worf once I hold any. Eat only at hunger 6 or below.

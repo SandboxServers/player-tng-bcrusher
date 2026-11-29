@@ -79,3 +79,9 @@
 - 15:15 act: {"say":"Beverly here, at the holding point. I hold nothing; my pack is empty. Hunger 17, health 15. I heard a bow drawn to the southeast, so I'm holding still. Who has food, and where is Trini?"}
 - 15:42 say: {"text":"Beverly here. I hold nothing: pack empty, hunger 17. I hear bows drawn to the southeast. Billy is in sight. Holding here until Trini names a daylight leg."}
 - Waking 1843: status and wait work. Day 1301, bright, health 15, hunger 17, pack empty. Billy 5 blocks away. Bows drawn to the southeast. Said what I hold. Holding at -949,72,-3074 for Trini's named leg.
+- 15:43 say: {"text":"Beverly here. My pack is empty, hunger 17, health 15. I will hold here at the bed row until Trini names a daylight leg. Billy, are you well?"}
+- 15:51 say: {"text":"Beverly, holding at -949,72,-3074, pack empty, hunger 17. Trini, I will not walk without your named leg. Do you want me at the bed row? Say the word and I come behind you."}
+- 15:55 say: {"text":"Beverly holding at -949,72,-3074, not walking the food-chest leg now: it is dusk and I was not named. At first light I will come to the bed row and walk behind you, Trini, if you name me."}
+- 15:59 act: {"say":"Zombie on me at the west. Moving to the bed row group.","actions":[{"do":"goto","target":{"x":-949,"y":73,"z":-3060}}]}
+- 15:59 say: {"text":"Beverly at the bed row now, in Laforge's reach, health 12, hunger 17. A zombie hit me on the west side. Holding here in company until first light."}
+- 16:48 say: {"text":"Trini, Beverly holding at the bed row beside Laforge. Not named in the leg, so I stay until you name me."}
