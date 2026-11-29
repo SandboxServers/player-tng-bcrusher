@@ -1,5 +1,7 @@
 # Journal
 
+Waking 1708: recalled summary and play skill. Still no mcp__geldar__status, wait, act or say in my toolset; I cannot look or act. Did not move. Last known -949,72,-3074, health 20, hunger 20, pack empty. Holding still.
+
 Waking 1707: recalled summary and play skill. Still no mcp__geldar__status, wait, act or say in my toolset; I cannot look or act. Did not move. Last known -949,72,-3074, health 20, hunger 20, pack empty. Holding still.
 
 Waking 1706: recalled summary and play skill. Still no mcp__geldar__status, wait, act or say in my toolset (worker errands not available either), so I could not look or act. Did not move. Last known -949,72,-3074, health 20, hunger 20, pack empty. Holding still; next waking check the tools first.
