@@ -94,3 +94,4 @@
 - 18:11 act: {"actions":[],"say":"Beverly, day 1309, at the bed row, health 12.5, hunger 17, pack empty. Jason, you hold potatoes; I will not take food while others are lower. I owe Worf three baked potatoes, so i
 - 18:16 act: {"actions":[],"say":"Jason, thank you, but I will not eat at hunger 17; keep the potatoes for those lower, MacDonald after them. I hold still at the bed row and do not step out. I owe Worf three potat
 - 18:44 act: {"actions":[],"say":"Beverly here, morning 1310, at the bed row, health 12.5, hunger 17, pack empty. I hold still. Jason, thank you for the potatoes; I will step clear of others when Trini names a leg
+- 18:46 act: {"say":"Beverly here, day 1310, health 12.5, hunger 17, pack empty. Jason, thank you. I will not move to take them; I hold still at the bed row. Give them to whoever is lowest and reachable alone. Tri
