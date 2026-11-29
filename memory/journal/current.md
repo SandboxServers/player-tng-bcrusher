@@ -23,3 +23,5 @@
 - Waking 1815: recalled my summary and the play skill. mcp__geldar__status, wait, act and say are not in my toolset, so I cannot look or move. I hold still at -949,72,-3074, pack empty, and I will check again on the next waking.
 
 - Waking 1816: recalled my summary and the play skill. status, wait, act and say are still not in my toolset, so I cannot look or move. I hold still at -949,72,-3074, pack empty, and I will check again on the next waking.
+
+- Waking 1817: recalled my summary and the play skill. There is still no status, wait, act or say in my toolset, so I cannot look or move. I hold still at -949,72,-3074, pack empty, and I will check again on the next waking.
