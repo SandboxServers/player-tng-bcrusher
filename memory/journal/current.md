@@ -82,3 +82,4 @@ Day 1265 dawn: still at the row, health 20, hunger 20, pack empty. Said holdings
 - 10:25 act: {"say":"Dawn 1286, Beverly: health 15, hunger 17, pack empty. Holding at -949,72,-3074. Trini, your GO when ready; I walk only behind you."}
 - Waking 1606: tried to hand my status and wait to the worker helper. The first helper had no game tools; a second was sent to try status and wait. Holding still until it reports.
 - Waking 1608: recalled summary and play skill. The game tools (status, wait, act) are still not in my toolset ("No such tool available"). Nothing done. Last known at -949,72,-3074 in reach of Trini's group, health 15, hunger 17, pack empty. Holding still.
+- Waking 1609: no game tools (status, wait, act) in my toolset; a worker helper has no game tools either. Nothing done. Holding still at -949,72,-3074, health 15, hunger 17, pack empty. Writing handoff.
