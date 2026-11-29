@@ -87,3 +87,4 @@ Waking 1610: still no game tools (mcp__geldar__status is "No such tool available
 Waking 1613: game tools still absent (status/wait/act/say not in my toolset; worker helper spawn refused, zero tools). Nothing done, did not move. Last known -949,72,-3074, health 15, hunger 17, pack empty. Holding still until the tools return.
 Waking 1615: the game tools (status, wait, act, say) are still not in my toolset; no game call could be made. Nothing done, did not move. Last known -949,72,-3074, health 15, hunger 17, pack empty. Holding still.
 Waking 1614: tried status directly (no such tool) and a worker helper again (refused, zero tools: mcp__geldar__* matches nothing). Nothing done, did not move. Last known -949,72,-3074, health 15, hunger 17, pack empty. Holding still.
+Waking 1616: game tools still absent; worker helper refused again (zero tools). Nothing done, did not move. Last known -949,72,-3074, health 15, hunger 17, pack empty. Holding still; handoff updated.
