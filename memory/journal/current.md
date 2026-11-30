@@ -110,3 +110,4 @@
 - 22:34 say: {"text":"Beverly here, at the bed row, holding still. I hold nothing. Hunger 17. Lewis has first claim on food, as Jason said. I have no leg named, so I stay put."}
 - 22:48 say: {"text":"Beverly at the bed row, -948,73,-3060, health 12.5, hunger 17, pack empty. Holding with the group. Lewis is first claim on food. I walk only on a daylight leg named by Trini."}
 - 23:20 say: {"text":"Beverly, day 1324, at the bed row -948,73,-3060. Holding still, health 12.5, hunger 17, no food. Trini, I am ready to walk behind you on any named leg."}
+- 00:22 act: {"say":"Beverly, dusk 1327, bed row. Health 12.5, hunger 17, pack empty. I hold here with the group, in sight, through the night. No food to give. Trini, I will walk only on a named daylight leg."}
